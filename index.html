@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width">
+    <title>Book Donation Form</title>
+  </head>
+  <body>
+
+    <h1>💊 Doctor's Appointment Form</h1>
+    <p>Fill in the form below to book your doctor's appointment</p>
+    <hr>
+
+    <form>
+
+      <fieldset>
+        <legend>Personal Details</legend>
+
+        <label>Name</label><br>
+        <input type="text" id="name" placeholder="Enter your full name"><br><br>
+
+        <label>Health ID</label><br>
+        <input type="password" id="health-id" placeholder="Enter your health ID"><br><br>
+
+        <label>Date of Birth</label><br>
+        <input type="date" id="donation-date"><br>
+
+      </fieldset>
+
+      <br>
+
+      <fieldset>
+        <legend>Appointment Details</legend>
+
+        <label>Choose Your Doctor</label><br>
+        <select id="category">
+          <option value="">-- Select a doctor --</option>
+          <option value="myers">Doctor Myers</option>
+          <option value="waite">Doctor Waite</option>
+          <option value="green">Doctor Green</option>
+          <option value="blake">Doctor Blake</option>
+        </select><br><br>
+
+        <label>Health Condition</label><br>
+        <input type="radio" name="condition" value="cold">
+        Cold<br>
+        <input type="radio" name="condition" value="fever">
+        Fever<br>
+        <input type="radio" name="condition" value="headache"> Headache<br><br>
+
+        <label>Additional Notes</label><br>
+        <textarea id="notes" rows="3" cols="35" placeholder="e.g. any additional health conditions we should take note of. "></textarea><br>
+
+      </fieldset>
+
+      <br>
+
+      <fieldset>
+        <legend>Preferred Appointment Day</legend>
+
+        <input type="checkbox" value="mon"> Monday<br>
+        <input type="checkbox" value="wed"> Wednesday<br>
+        <input type="checkbox" value="fri"> Friday<br>
+
+      </fieldset>
+
+      <br>
+      <input type="submit" value="Submit Form">
+
+    </form>
+
+  </body>
+</html>
